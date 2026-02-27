@@ -1,6 +1,6 @@
 // Configuration
-const BUY_RATE = 93.50;
-const SELL_RATE = 89.25;
+const BUY_RATE = 96.50;
+const SELL_RATE = 92.25;
 const WHATSAPP_NUMBER = "+919112693374";
 
 let currentMode = 'buy'; // 'buy' or 'sell'
@@ -61,3 +61,4 @@ function redirectToWhatsApp() {
 document.addEventListener('DOMContentLoaded', () => {
     calculate();
 });
+
