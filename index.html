@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerald P2P | Fast & Secure Financial Exchange</title>
+    <meta name="description" content="Buy and sell assets with the best P2P rates. Instant WhatsApp confirmation. Secure, fast, and reliable.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">EMERALD<span>P2P</span></div>
+        <div class="nav-links">
+            <a href="#how-it-works">How it works</a>
+            <a href="#calculator" class="cta-nav">Trade Now</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Peer-to-Peer Finance <br><span class="highlight">Redefined.</span></h1>
+            <p class="fade-in delay-1">Get the best market rates for buying and selling. Secure transactions with instant WhatsApp confirmation.</p>
+            <div class="hero-btns fade-in delay-2">
+                <a href="#calculator" class="btn btn-primary">Check Rates</a>
+                <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glow-sphere"></div>
+        </div>
+    </header>
+
+    <section id="calculator" class="calc-section">
+        <div class="container">
+            <div class="calc-card">
+                <div class="calc-tabs">
+                    <button id="buy-tab" class="tab active" onclick="setMode('buy')">I want to Buy</button>
+                    <button id="sell-tab" class="tab" onclick="setMode('sell')">I want to Sell</button>
+                </div>
+                
+                <div class="calc-body">
+                    <div class="input-group">
+                        <label for="amount">Enter Amount (USD)</label>
+                        <div class="input-wrapper">
+                            <input type="number" id="amount" placeholder="0.00" value="100" oninput="calculate()">
+                            <span class="currency-tag">USD</span>
+                        </div>
+                    </div>
+
+                    <div class="rate-info">
+                        <div class="rate-item">
+                            <span>Expected Rate:</span>
+                            <span id="display-rate" class="rate-val">₹ 0.00</span>
+                        </div>
+                        <div class="rate-item total">
+                            <span>You will <span id="mode-text">pay</span>:</span>
+                            <span id="display-total" class="total-val">₹ 0.00</span>
+                        </div>
+                    </div>
+
+                    <button id="confirm-btn" class="btn btn-large" onclick="redirectToWhatsApp()">
+                        Confirm & Message on WhatsApp
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </button>
+                    <p class="disclaimer">Final rate may vary slightly based on live market movement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="steps-section">
+        <h2 class="section-title">How it works</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-num">01</div>
+                <h3>Check Live Rates</h3>
+                <p>Use our real-time calculator to see current buying and selling prices.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">02</div>
+                <h3>Confirm Quote</h3>
+                <p>Click the confirmation button to lock in your initial quote.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">03</div>
+                <h3>Transfer Instantly</h3>
+                <p>Complete the transaction directly on WhatsApp with our verified team.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo">EMERALD<span>P2P</span></div>
+        <p>&copy; 2026 Emerald Financial Services. Secure. Fast. Transparent.</p>
+        <div class="socials">
+            <a href="https://wa.me/919112693374">WhatsApp Support</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
